@@ -1,0 +1,22 @@
+body{
+    text-align:center;
+    background-color: bisque;
+    color: black;
+}
+.para{
+    text-align: left;
+}
+h3{
+    text-align: left;
+}
+img{
+    width: 300px;
+    height: 200px;
+    border-radius: 20px;
+    border-color: black;
+    background-color: aqua;
+}
+.contact{
+    background-color: bisque;
+    color:black
+}
